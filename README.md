@@ -7,7 +7,7 @@
 ## Latest Release of Crusader Kings 3 DLC Unlocker
 
 - **Version:** `5.0.0.5`
-- **Download:** [Latest Release](#)
+- **Download:** [Latest Release](https://github.com/CrusaderKings3-DLCUnlocker/.github/releases)
 
 Check the Releases page for the latest builds, updates and changelog.
 
